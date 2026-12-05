@@ -1,0 +1,19 @@
+name: mofatsh_app
+description: تطبيق نقل ملفات الفيديو إلى مجلد Download بعد التحقق من كلمة السر.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.3.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/One.mp4
+    - assets/Tow.mp4
